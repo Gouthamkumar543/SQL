@@ -126,3 +126,4 @@ SELECT * FROM ordet_items;
 SELECT * FROM orders;
 SELECT * FROM payments;
 SELECT * FROM products;
+
